@@ -10,7 +10,10 @@ You can configure a list of presets in the `youtupi.conf` file:
 ]
 ```
 
-And they will be accessible from the YouTuPi UI from the "Presets" search option.
+And they will be accessible from the YouTuPi UI from the "Presets" search option:
 
-![Presets](wiki/images/presets.png)
-![Example preset](wiki/images/preset.png)
+[[images/presets.png]]
+
+Example preset from the UI:
+
+[[images/preset.png]]
